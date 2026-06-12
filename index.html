@@ -3,9 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+    <div class="weather-card">
+        <header class="card-header">
+            <div id="live-clock" class="clock">00:00:00 AM | 00/00/0000</div>
+            
+            <form id="search-form" class="search-form">
+                <input type="text" id="city-input" placeholder="Enter city name..." required>
+                <button type="submit">Scan</button>
+            </form>
+        </header>
+
+        <main id="weather-display" class="display-area">
+            <div class="welcome-text">Enter a city to check the current weather details.</div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>

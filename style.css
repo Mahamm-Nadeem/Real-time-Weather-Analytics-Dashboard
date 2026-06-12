@@ -1,0 +1,165 @@
+/* Color scheme matching your UI design screenshot exactly */
+:root {
+    --bg-main: #0b0f19;
+    --bg-card: rgba(28, 35, 51, 0.7);
+    --bg-input: rgba(9, 13, 22, 0.6);
+    --accent-blue: #70b5f5;
+    --text-white: #ffffff;
+    --text-muted: #94a3b8;
+    --text-danger: #ef4444;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-white);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Glassmorphism Dashboard Container */
+.weather-card {
+    background-color: var(--bg-card);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    max-width: 460px;
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.card-header {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.clock {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    color: var(--accent-blue);
+    font-weight: 600;
+}
+
+.search-form {
+    display: flex;
+    gap: 10px;
+}
+
+.search-form input {
+    flex: 1;
+    background-color: var(--bg-input);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 12px 16px;
+    border-radius: 12px;
+    color: var(--text-white);
+    font-size: 1rem;
+    outline: none;
+    transition: border 0.2s ease;
+}
+
+.search-form input:focus {
+    border-color: var(--accent-blue);
+}
+
+.search-form button {
+    background-color: var(--accent-blue);
+    color: #0f172a;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.search-form button:hover {
+    background-color: #8cc3f8;
+}
+
+/* Data Display & Result Styles */
+.display-area {
+    min-height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.welcome-text {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.weather-info {
+    text-align: center;
+}
+
+.weather-info h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.weather-info img {
+    width: 80px;
+    height: 80px;
+}
+
+.condition {
+    text-transform: capitalize;
+    color: var(--text-muted);
+    font-size: 1rem;
+    margin-top: -5px;
+}
+
+.temp-display {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+/* Grid for sub-metrics (Humidity & Wind) */
+.metrics-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.metric-box {
+    background-color: rgba(9, 13, 22, 0.4);
+    padding: 15px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.metric-label {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 5px;
+}
+
+.metric-value {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.error-text {
+    color: var(--text-danger);
+    text-align: center;
+    font-weight: 500;
+    line-height: 1.5;
+}
